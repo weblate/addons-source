@@ -4,13 +4,15 @@
 # Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>, 2013.
 # Tadas Masiulionis <tadzikaz@gmail.com>, 2025.
 # openSUSE Lietuviškai <opensuse.lietuviu.kalba@gmail.com>, 2026.
+# Tadas Masiulionis <tadasmasiulionis@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: lt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-14 11:59-0800\n"
-"PO-Revision-Date: 2026-01-04 20:01+0000\n"
-"Last-Translator: openSUSE Lietuviškai <opensuse.lietuviu.kalba@gmail.com>\n"
+"PO-Revision-Date: 2026-12-04 17:37+0000\n"
+"Last-Translator: Tadas Masiulionis "
+"<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
 "project/addons/lt/>\n"
 "Language: lt\n"
@@ -19,7 +21,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 "Generated-By: pygettext.py 1.4\n"
 "X-Poedit-Language: Lithuanian\n"
 "X-Poedit-Country: LITHUANIA\n"
@@ -566,7 +568,7 @@ msgstr "Pridėti personažo atvaizdus..."
 #: AvatarGenerator/AvatarGenerator.py:314
 #, python-brace-format
 msgid "{} avatar images were sucessfully added."
-msgstr "{} personažo atvaizdai buvo sėkmingai pridėti."
+msgstr "{} personažo atvaizdai sėkmingai pridėti."
 
 #: AvatarGenerator/AvatarGenerator.py:318
 msgid "There was no avatar image to add. "
@@ -4346,7 +4348,7 @@ msgstr ""
 
 #: DynamicWeb/dynamicweb.py:2956
 msgid "Click on the map to show it full-screen"
-msgstr ""
+msgstr "Spustelėkite žemėlapį, kad atvertumėte jį per visą ekraną"
 
 #: DynamicWeb/dynamicweb.py:2960
 msgid "Configure"
@@ -4656,12 +4658,12 @@ msgstr "Nėra pavadinimo"
 #: DynamicWeb/dynamicweb.py:3165 GraphView/graphview.py:1088
 #: LifeLineChartView/lifelinechartview.py:508
 msgid "Zoom in"
-msgstr "ARTINTI"
+msgstr "Artinti"
 
 #: DynamicWeb/dynamicweb.py:3166 GraphView/graphview.py:1095
 #: LifeLineChartView/lifelinechartview.py:518
 msgid "Zoom out"
-msgstr "TOLINTI"
+msgstr "Tolinti"
 
 #: DynamicWeb/dynamicweb.py:3167
 msgid "all"
@@ -5264,6 +5266,8 @@ msgid ""
 "Your image has been converted and the original file has been deleted, and "
 "the full path has been updated!"
 msgstr ""
+"Jūsų nuotrauka buvo konvertuota, pirminė rinkmena – ištrinta, o visas kelias "
+"– atnaujintas!"
 
 #: EditExifMetadata/editexifmetadata.py:816
 msgid ""
@@ -16872,7 +16876,7 @@ msgstr ""
 
 #: GrampsWebApiDb/grampswebapidb.py:1228
 msgid "Clear local mirror before full resync"
-msgstr ""
+msgstr "Išvalyti vietinę kopiją prieš visišką pakartotinį sinchronizavimą"
 
 #: GrampsWebApiDb/mintapikeytool.gpr.py:23 GrampsWebApiDb/mintapikeytool.py:129
 msgid "Generate Gramps Web API key"
@@ -17778,7 +17782,7 @@ msgstr "Paryškinti pradinį asmenį"
 
 #: GraphView/graphview.py:757 GraphView/graphview.py:3747
 msgid "Show full dates"
-msgstr ""
+msgstr "Rodyti visą datą"
 
 #: GraphView/graphview.py:761 GraphView/graphview.py:3755
 msgid "Show places"
@@ -17801,10 +17805,8 @@ msgid "Vertical: Top to Bottom"
 msgstr ""
 
 #: GraphView/graphview.py:779
-#, fuzzy
-#| msgid "Toggle Selection"
 msgid "Time Direction"
-msgstr "Pasirinkimo inversija"
+msgstr "Laiko kryptis"
 
 #: GraphView/graphview.py:784
 msgid "Limit number of people displayed (use 0 for unlimited)"
@@ -17922,11 +17924,11 @@ msgstr "Pasirinkite Nieko"
 
 #: GraphView/graphview.py:1102 LifeLineChartView/lifelinechartview.py:527
 msgid "Zoom to original"
-msgstr ""
+msgstr "Priartinti iki pradinio dydžio"
 
 #: GraphView/graphview.py:1109 LifeLineChartView/lifelinechartview.py:534
 msgid "Zoom to best fit"
-msgstr ""
+msgstr "Pritaikyti mastelį"
 
 #: GraphView/graphview.py:1116
 msgid "Go to active person"
@@ -17962,17 +17964,19 @@ msgstr "Metų vidurkis tarp dviejų kartų"
 
 #: GraphView/graphview.py:1181
 msgid "Spacings"
-msgstr ""
+msgstr "Tarpai"
 
 #: GraphView/graphview.py:1186
 msgid "All connected"
-msgstr ""
+msgstr "Visi sujungti"
 
 #: GraphView/graphview.py:1188
 msgid ""
 "Show all connected persons limited by generation restrictions.\n"
 "Works slow, so don't set large generation values."
 msgstr ""
+"Rodyti visus susijusius asmenis, taikant kartų skaičiaus apribojimus.\n"
+"Veikia lėtai, todėl nenustatykite didelių kartų skaičiaus reikšmių."
 
 #: GraphView/graphview.py:1330
 msgid "Add active person"
@@ -18029,10 +18033,13 @@ msgid ""
 "{people_missing} people won't be shown. You can change this limit in the "
 "view configuration."
 msgstr ""
+"Šioje diagramoje būtų bent {people_count} asmenų – tai viršija "
+"{people_limit} asmenų apribojimą. Dėl našumo sumetimų bent {people_missing} "
+"asmenų nebus rodoma. Šį apribojimą galite pakeisti rodinio konfigūracijoje."
 
 #: GraphView/graphview.py:2671
 msgid "Incomplete graph"
-msgstr ""
+msgstr "Neužbaigta diagrama"
 
 #: GraphView/graphview.py:3040
 msgid "Image on right side"
@@ -18399,7 +18406,7 @@ msgstr ""
 
 #: HistContext/HistContext.py:135
 msgid "Use full dates"
-msgstr ""
+msgstr "Naudoti visos datos formatą"
 
 #: HistContext/HistContext.py:138
 msgid "Foreground color items in lifespan"
@@ -19874,7 +19881,7 @@ msgstr ""
 
 #: NameSuite/name_processor/views/gramplet.py:64
 msgid "Patronymic applied successfully!"
-msgstr ""
+msgstr "Tėvavardis sėkmingai pritaikytas!"
 
 #: NameSuite/name_processor/views/gramplet.py:90
 #, fuzzy
@@ -22449,6 +22456,7 @@ msgstr ""
 #: PostgreSQLEnhanced/postgresqlenhanced.py:1207
 msgid "Full-text search requires JSONB support or search capabilities"
 msgstr ""
+"Viso teksto paieškai reikalingas JSONB palaikymas arba paieškos galimybės"
 
 #: PostgreSQLEnhanced/queries.py:364
 msgid "pg_trgm extension required for duplicate detection"
@@ -26367,7 +26375,7 @@ msgstr ""
 
 #: WebSearch/WebSearch.py:2428
 msgid "Attribute has been successfully added"
-msgstr ""
+msgstr "Požymis sėkmingai pridėtas"
 
 #: WebSearch/WebSearch.py:2460
 #, python-brace-format
